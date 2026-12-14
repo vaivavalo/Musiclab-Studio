@@ -14,3 +14,7 @@ Avvia un server statico dalla cartella estratta (`python -m http.server 8000`) e
 
 ## Supabase
 La tabella public.music_projects è già stata creata sul progetto Musiclab-Studio con quattro policy RLS per proprietario e permessi solo authenticated. `schema.sql` è una copia documentale della migrazione già applicata, non eseguirla nuovamente. Nel codice è inclusa solo la publishable key, che è pubblica per definizione; non inserire password database, service_role o secret key nel repository.
+
+
+## v0.2.0 — Track editor
+Selezione traccia/battuta, piano roll a due ottave, velocity per step e nota, override locali, inviluppo ADSR, waveform, detune, FM ratio/index, vibrato, filtro e pitch. I progetti v1 sono migrati automaticamente senza modificare lo schema Supabase. Il test iOS rimane disponibile.
